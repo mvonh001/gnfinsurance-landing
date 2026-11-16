@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://brightwaterinsurancegroup.com/blog/index.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -291,6 +291,18 @@
   <url>
     <loc>https://brightwaterinsurancegroup.com/blog/cobra-and-medicare-the-trap-almost-nobody-warns-you-about.html</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://brightwaterinsurancegroup.com/blog/medicare-advantage-or-medigap-the-second-decade-question.html</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://brightwaterinsurancegroup.com/blog/miami-dade-caregivers-helping-a-parent-through-their-first-enrollment.html</loc>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -46,7 +46,7 @@ Machine-consumed by the weekly auto-post job. Human-edited anytime.
 - [x] Helping your Spanish-speaking parents navigate Medicare: a bilingual family guide (English post) — PUBLISHED 2026-09-21 · helping-your-spanish-speaking-parents-navigate-medicare
 - [ ] Why Miami seniors should review provider networks yearly (hospital systems shift — no names)
 - [x] Retiring to Florida: moving your Medicare when you become a Florida resident — PUBLISHED 2026-10-26 · retiring-to-florida-moving-your-medicare-when-you-become-a-florida-resident
-- [ ] Miami-Dade caregivers: helping a parent through their first enrollment
+- [x] Miami-Dade caregivers: helping a parent through their first enrollment — PUBLISHED 2026-11-16 · miami-dade-caregivers-helping-a-parent-through-their-first-enrollment
 
 ## HARVESTED (from ads search-terms — auto-appended once campaigns run)
 (empty — populates after launch)
@@ -77,3 +77,4 @@ Machine-consumed by the weekly auto-post job. Human-edited anytime.
 - 2026-10-26 · retiring-to-florida-moving-your-medicare-when-you-become-a-florida-resident · Retiring to Florida / permanent move (evergreen local; queue empty, generated fresh; skipped provider-networks topic — covered by server-only live post will-your-doctor-still-be-in-network-in-january, operator decision pending)
 - 2026-11-02 · news-roundup-2026-11 · NEWS SWEEP 2026-11 (published from queue; index/sitemap rebuilt from live to keep server-only post switching-medicare-plans-what-actually-happens)
 - 2026-11-09 · cobra-and-medicare-the-trap-almost-nobody-warns-you-about · COBRA and Medicare (evergreen general, alternating after local; queue empty, generated fresh; index/sitemap built from live to keep server-only post the-cost-of-doing-nothing-this-enrollment-season)
+- 2026-11-16 · miami-dade-caregivers-helping-a-parent-through-their-first-enrollment · Miami-Dade caregivers / parent's first enrollment (evergreen local, alternating after general; queue empty, generated fresh; skipped provider-networks topic — still pending operator decision; index/sitemap built from live to keep server-only post medicare-advantage-or-medigap-the-second-decade-question)
