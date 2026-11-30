@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://brightwaterinsurancegroup.com/blog/index.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -315,6 +315,18 @@
   <url>
     <loc>https://brightwaterinsurancegroup.com/blog/hsas-and-medicare-why-the-six-month-lookback-matters.html</loc>
     <lastmod>2026-11-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://brightwaterinsurancegroup.com/blog/two-weeks-left-fixing-a-rushed-medicare-choice.html</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://brightwaterinsurancegroup.com/blog/what-medigap-letters-plan-g-plan-n-actually-mean.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

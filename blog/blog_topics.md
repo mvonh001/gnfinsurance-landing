@@ -23,7 +23,7 @@ Machine-consumed by the weekly auto-post job. Human-edited anytime.
 - [x ] The Part D late-enrollment penalty and the "creditable coverage" letter you shouldn't throw away — PUBLISHED 2026-10-12 · the-part-d-late-enrollment-penalty-and-the-creditable-coverage-letter
 - [x] COBRA and Medicare: the trap almost nobody warns you about — PUBLISHED 2026-11-09 · cobra-and-medicare-the-trap-almost-nobody-warns-you-about
 - [x] HSAs and Medicare: why the six-month lookback matters if you're still contributing — PUBLISHED 2026-11-23 · hsas-and-medicare-why-the-six-month-lookback-matters
-- [ ] What Medigap letters (Plan G, Plan N) actually mean — the alphabet demystified
+- [x] What Medigap letters (Plan G, Plan N) actually mean — the alphabet demystified — PUBLISHED 2026-11-30 · what-medigap-letters-plan-g-plan-n-actually-mean
 - [ ] Does Medicare cover dental, vision, and hearing? The honest answer
 - [ ] What IRMAA is and why higher earners pay more for Parts B and D
 - [ ] Medicare and your spouse: why turning 65 is an individual event
@@ -79,3 +79,4 @@ Machine-consumed by the weekly auto-post job. Human-edited anytime.
 - 2026-11-09 · cobra-and-medicare-the-trap-almost-nobody-warns-you-about · COBRA and Medicare (evergreen general, alternating after local; queue empty, generated fresh; index/sitemap built from live to keep server-only post the-cost-of-doing-nothing-this-enrollment-season)
 - 2026-11-16 · miami-dade-caregivers-helping-a-parent-through-their-first-enrollment · Miami-Dade caregivers / parent's first enrollment (evergreen local, alternating after general; queue empty, generated fresh; skipped provider-networks topic — still pending operator decision; index/sitemap built from live to keep server-only post medicare-advantage-or-medigap-the-second-decade-question)
 - 2026-11-23 · hsas-and-medicare-why-the-six-month-lookback-matters · HSAs and Medicare six-month lookback (evergreen general, alternating after local; queue empty, generated fresh; OEP seasonal >3 wks out; index/sitemap built from live to keep server-only post five-questions-to-ask-before-you-renew)
+- 2026-11-30 · what-medigap-letters-plan-g-plan-n-actually-mean · Medigap letters / alphabet demystified (evergreen general; local turn but only remaining local topic is provider-networks, still pending operator decision; queue empty, generated fresh; OEP seasonal 26 days out, >3 wks; index/sitemap built from live to keep server-only post two-weeks-left-fixing-a-rushed-medicare-choice)
